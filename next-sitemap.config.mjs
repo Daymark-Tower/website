@@ -4,7 +4,7 @@ import path from "path";
 /** @type {import('next-sitemap').IConfig} */
 const config = {
   /* Keep in step with SITE_URL in lib/studio.ts */
-  siteUrl: "https://daymarktower.com",
+  siteUrl: "https://daymarktower.vercel.app",
   generateRobotsTxt: true,
   robotsTxtOptions: {
     policies: [

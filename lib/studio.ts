@@ -4,9 +4,9 @@
  */
 import type { FaqEntry } from "../components/ui";
 
-/* Placeholders until the domain, inbox and Play developer account exist — see README */
-export const SITE_URL = "https://daymarktower.com";
-export const SITE_HOST = "daymarktower.com";
+/* Live on Vercel; the inbox and Play developer account are still placeholders — see README */
+export const SITE_URL = "https://daymarktower.vercel.app";
+export const SITE_HOST = "daymarktower.vercel.app";
 export const STUDIO_NAME = "Daymark Tower";
 export const TAGLINE = "Cozy mobile games, fair from the first tap";
 export const ABOUT =

@@ -1,20 +1,22 @@
 import type { Metadata, Viewport } from "next";
-import { Bricolage_Grotesque, Figtree } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { ABOUT, FOUNDED, PLAY_DEV_URL, SITE_URL, STUDIO_NAME, SUPPORT_EMAIL, TAGLINE } from "../lib/studio";
 
-const display = Bricolage_Grotesque({
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
+/* Self-hosted (OFL) variable fonts, latin subset, in app/fonts/. next/font/google fetches the CSS at
+   build time and Turbopack failed on what Vercel's build machines got back, so the files live in the repo. */
+const display = localFont({
+  src: "./fonts/bricolage-grotesque-latin-var.woff2",
+  weight: "500 800",
   variable: "--font-display",
   display: "swap",
 });
 
-const body = Figtree({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
+const body = localFont({
+  src: "./fonts/figtree-latin-var.woff2",
+  weight: "400 800",
   variable: "--font-body",
   display: "swap",
 });
